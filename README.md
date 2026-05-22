@@ -7,19 +7,6 @@
 
 ---
 
-## 🛠 Stack & Specialty
-
-**Data & AI Infrastructure**  
-Django · Celery · PostgreSQL (pg_trgm, pgvector) · Redis · MCP servers · RAG · Kiwi (Korean NLP) · HDBSCAN
-
-**Full-Stack**  
-Python · TypeScript · Next.js · React · Docker · nginx
-
-**Data Ingestion**  
-Chrome CDP scraping · multi-source polling · 20+ scheduled jobs in production
-
----
-
 ## 📌 Selected Work
 
 ### Korean Stock Data Platform + MCP Server (B2C, Operating)
