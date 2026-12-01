@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 418" width="600" height="418" role="img" aria-labelledby="t d">
+  <title id="t">jackblackbla terminal</title>
+  <desc id="d">$ whoami 이건우. 회사의 반복 업무를 시스템으로 바꿉니다 $ ship --client family-office 투자 성과 보고서 2주 → 3시간 $ ship --client marketing-agency 시트 30개, 카톡방 100개를 시스템 하나로 $ ship --client subscription-saas 고객사 구독 매출 월 3,800만 원까지</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", monospace; font-size: 20px; fill: #e6edf3; }
+    .bar { font-size: 13px; fill: #8b949e; }
+    .p { fill: #3fb950; font-weight: 700; }
+    .dim { fill: #8b949e; }
+    .str { fill: #a5d6ff; }
+    .ok { fill: #3fb950; font-weight: 700; }
+    .cur { fill: #e6edf3; }
+    .cover { fill: #0d1117; }
+    /* Base styles are the final frame; keyframes play the 16s loop on top of them. */
+    @keyframes all { 0%, 95.000% { opacity: 1; } 97.500%, 100% { opacity: 0; } }
+    .all { animation: all 16.0s linear infinite; }
+    @keyframes ty0 { 0%, 2.500% { transform: translateX(0); animation-timing-function: steps(6, end); } 5.625%, 100% { transform: translateX(72px); } }
+    .ty0 { transform: translateX(72px); animation: ty0 16.0s linear infinite; }
+    @keyframes cu0 { 0%, 7.177% { opacity: 1; } 7.187%, 100% { opacity: 0; } }
+    .cu0 { opacity: 0; animation: cu0 16.0s linear infinite; }
+    @keyframes o1 { 0%, 7.177% { opacity: 0; } 7.187%, 100% { opacity: 1; } }
+    .o1 { animation: o1 16.0s linear infinite; }
+    @keyframes p2 { 0%, 7.177% { opacity: 0; } 7.187%, 100% { opacity: 1; } }
+    .p2 { animation: p2 16.0s linear infinite; }
+    @keyframes ty2 { 0%, 9.375% { transform: translateX(0); animation-timing-function: steps(27, end); } 16.125%, 100% { transform: translateX(324px); } }
+    .ty2 { transform: translateX(324px); animation: ty2 16.0s linear infinite; }
+    @keyframes cu2 { 0%, 7.177% { opacity: 0; } 7.187%, 17.677% { opacity: 1; } 17.688%, 100% { opacity: 0; } }
+    .cu2 { opacity: 0; animation: cu2 16.0s linear infinite; }
+    @keyframes o3 { 0%, 17.677% { opacity: 0; } 17.688%, 100% { opacity: 1; } }
+    .o3 { animation: o3 16.0s linear infinite; }
+    @keyframes p4 { 0%, 17.677% { opacity: 0; } 17.688%, 100% { opacity: 1; } }
+    .p4 { animation: p4 16.0s linear infinite; }
+    @keyframes ty4 { 0%, 19.875% { transform: translateX(0); animation-timing-function: steps(30, end); } 27.375%, 100% { transform: translateX(360px); } }
+    .ty4 { transform: translateX(360px); animation: ty4 16.0s linear infinite; }
+    @keyframes cu4 { 0%, 17.677% { opacity: 0; } 17.688%, 28.927% { opacity: 1; } 28.938%, 100% { opacity: 0; } }
+    .cu4 { opacity: 0; animation: cu4 16.0s linear infinite; }
+    @keyframes o5 { 0%, 28.927% { opacity: 0; } 28.938%, 100% { opacity: 1; } }
+    .o5 { animation: o5 16.0s linear infinite; }
+    @keyframes p6 { 0%, 28.927% { opacity: 0; } 28.938%, 100% { opacity: 1; } }
+    .p6 { animation: p6 16.0s linear infinite; }
+    @keyframes ty6 { 0%, 31.125% { transform: translateX(0); animation-timing-function: steps(31, end); } 38.875%, 100% { transform: translateX(372px); } }
+    .ty6 { transform: translateX(372px); animation: ty6 16.0s linear infinite; }
+    @keyframes cu6 { 0%, 28.927% { opacity: 0; } 28.938%, 40.428% { opacity: 1; } 40.438%, 100% { opacity: 0; } }
+    .cu6 { opacity: 0; animation: cu6 16.0s linear infinite; }
+    @keyframes o7 { 0%, 40.428% { opacity: 0; } 40.438%, 100% { opacity: 1; } }
+    .o7 { animation: o7 16.0s linear infinite; }
+    @keyframes idle { 0%, 43.240% { opacity: 0; } 43.250%, 100% { opacity: 1; } }
+    .idle { animation: idle 16.0s linear infinite; }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+    .blink { animation: blink 1s steps(1, end) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <clipPath id="inner"><rect x="3" y="3" width="594" height="412" rx="8"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="598" height="416" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f57"/>
+  <circle cx="44" cy="22" r="6" fill="#febc2e"/>
+  <circle cx="64" cy="22" r="6" fill="#28c840"/>
+  <text class="bar" x="300" y="27" text-anchor="middle">~/jackblackbla</text>
+  <g clip-path="url(#inner)">
+  <g class="all">
+    <text x="28" y="84"><tspan class="p">$</tspan></text>
+    <text x="52" y="84" textLength="72" lengthAdjust="spacingAndGlyphs">whoami</text>
+    <g class="ty0">
+      <rect class="cover" x="52" y="62" width="96" height="30"/>
+      <rect class="cur cu0" x="52" y="65" width="12" height="24"/>
+    </g>
+    <text class="o1" x="28" y="116">이건우. 회사의 반복 업무를 시스템으로 바꿉니다</text>
+    <text class="p2" x="28" y="160"><tspan class="p">$</tspan></text>
+    <text x="52" y="160" textLength="324" lengthAdjust="spacingAndGlyphs">ship <tspan class="dim">--client</tspan> <tspan class="str">family-office</tspan></text>
+    <g class="ty2">
+      <rect class="cover" x="52" y="138" width="348" height="30"/>
+      <rect class="cur cu2" x="52" y="141" width="12" height="24"/>
+    </g>
+    <text class="o3" x="28" y="192"><tspan class="ok">✓</tspan> 투자 성과 보고서 2주 → 3시간</text>
+    <text class="p4" x="28" y="236"><tspan class="p">$</tspan></text>
+    <text x="52" y="236" textLength="360" lengthAdjust="spacingAndGlyphs">ship <tspan class="dim">--client</tspan> <tspan class="str">marketing-agency</tspan></text>
+    <g class="ty4">
+      <rect class="cover" x="52" y="214" width="384" height="30"/>
+      <rect class="cur cu4" x="52" y="217" width="12" height="24"/>
+    </g>
+    <text class="o5" x="28" y="268"><tspan class="ok">✓</tspan> 시트 30개, 카톡방 100개를 시스템 하나로</text>
+    <text class="p6" x="28" y="312"><tspan class="p">$</tspan></text>
+    <text x="52" y="312" textLength="372" lengthAdjust="spacingAndGlyphs">ship <tspan class="dim">--client</tspan> <tspan class="str">subscription-saas</tspan></text>
+    <g class="ty6">
+      <rect class="cover" x="52" y="290" width="396" height="30"/>
+      <rect class="cur cu6" x="52" y="293" width="12" height="24"/>
+    </g>
+    <text class="o7" x="28" y="344"><tspan class="ok">✓</tspan> 고객사 구독 매출 월 3,800만 원까지</text>
+    <g class="idle">
+      <text x="28" y="388"><tspan class="p">$</tspan></text>
+      <rect class="cur blink" x="52" y="369" width="12" height="24"/>
+    </g>
+  </g>
+  </g>
+</svg>
